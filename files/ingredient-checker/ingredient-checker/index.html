@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Ingredient Checker — Indian Snacks (Offline)</title>
+<meta name="description" content="Check Indian snack ingredient labels for safety, allergens, and health risk — 100% offline, on your device."/>
+<link rel="manifest" href="manifest.json"/>
+<meta name="theme-color" content="#1A1612"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header>
+  <div class="hdr">
+    <div class="hdr-top">
+      <div class="logo" aria-hidden="true">🌿</div>
+      <div>
+        <h1>Ingredient Checker</h1>
+        <p>Indian snack safety analyser</p>
+      </div>
+    </div>
+    <div class="badge-row">
+      <span class="offline-badge">🟢 Fully offline — no internet needed</span>
+      <button class="version-badge" id="version-badge" onclick="openModal('about-modal')" aria-haspopup="dialog">ⓘ <span id="version-label">Dataset v…</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main-content" tabindex="-1">
+
+  <div class="disclaimer-banner" role="note">
+    <span aria-hidden="true">⚠️</span>
+    <span><strong>Not medical advice.</strong> Informational only — verdicts reflect general food-safety guidance and may be disputed. See our <button onclick="openModal('disclaimer-modal')">full disclaimer</button>.</span>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="Input method">
+    <button class="tab active" role="tab" aria-selected="true" id="tabbtn-photo" aria-controls="panel-photo" onclick="switchTab('photo')">📷 Photo</button>
+    <button class="tab" role="tab" aria-selected="false" id="tabbtn-manual" aria-controls="panel-manual" onclick="switchTab('manual')">✏️ Manual</button>
+    <button class="tab" role="tab" aria-selected="false" id="tabbtn-snacks" aria-controls="panel-snacks" onclick="switchTab('snacks')">🍿 Snacks</button>
+    <button class="tab" role="tab" aria-selected="false" id="tabbtn-history" aria-controls="panel-history" onclick="switchTab('history')">🕘 History</button>
+  </div>
+
+  <!-- PHOTO TAB -->
+  <div class="panel active" id="panel-photo" role="tabpanel" aria-labelledby="tabbtn-photo">
+    <video id="video" autoplay playsinline aria-label="Camera preview"></video>
+    <canvas id="canvas"></canvas>
+    <img id="img-preview" alt="Uploaded ingredient label preview"/>
+    <label class="upload-zone" for="file-in">
+      <input type="file" id="file-in" accept="image/*" onchange="handleFile(event)"/>
+      <div class="upload-icon" aria-hidden="true">📷</div>
+      <h3>Upload a photo of the ingredients label</h3>
+      <p>Tap to choose a photo from your device</p>
+    </label>
+    <div class="cam-row">
+      <button class="btn orange" onclick="startCam()" id="btn-cam">📹 Use camera</button>
+      <button class="btn" onclick="snap()" id="btn-snap" style="display:none">📸 Capture</button>
+      <button class="btn" onclick="stopCam()" id="btn-stopcam" style="display:none">✕ Stop</button>
+    </div>
+    <div class="ocr-box" id="ocr-box" style="display:none">
+      <label for="ocr-out">Text read from image (OCR)</label>
+      <div id="ocr-out" aria-live="polite">—</div>
+    </div>
+    <button class="analyze-btn" id="btn-analyze-photo" onclick="doAnalyze('photo')" disabled>🔬 Analyse Ingredients</button>
+  </div>
+
+  <!-- MANUAL TAB -->
+  <div class="panel" id="panel-manual" role="tabpanel" aria-labelledby="tabbtn-manual">
+    <p style="font-size:13px;color:var(--gray);margin-bottom:10px;">Type or paste the ingredients list — or type a snack name to auto-fill:</p>
+
+    <div class="snack-search-box">
+      <label for="snack-search">🍿 Search by snack name (optional)</label>
+      <input type="text" id="snack-search" placeholder="e.g. Kurkure, Lay's, Maggi, Haldiram..." oninput="searchSnack(this.value)"/>
+      <div class="snack-match-card" id="snack-match">
+        <h4 id="match-name"></h4>
+        <p id="match-brand"></p>
+        <button class="use-snack-btn" onclick="useSnack()">✓ Use this snack's ingredients</button>
+      </div>
+    </div>
+
+    <label for="manual-in" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Ingredients list</label>
+    <textarea id="manual-in" placeholder="e.g. Refined wheat flour, palmolein oil, sugar, salt, dextrose, maltodextrin, spices, MSG, INS 110, artificial colour, sodium benzoate..."></textarea>
+    <button class="analyze-btn" onclick="doAnalyze('manual')">🔬 Analyse Ingredients</button>
+  </div>
+
+  <!-- SNACK BROWSER TAB -->
+  <div class="panel" id="panel-snacks" role="tabpanel" aria-labelledby="tabbtn-snacks">
+    <div class="stats-row">
+      <div class="stat-box"><div class="stat-num" style="color:var(--green)" id="stat-snacks">–</div><div class="stat-lbl">Snacks</div></div>
+      <div class="stat-box"><div class="stat-num" style="color:var(--orange)" id="stat-ingredients">–</div><div class="stat-lbl">Ingredients</div></div>
+      <div class="stat-box"><div class="stat-num" style="color:var(--red)">100%</div><div class="stat-lbl">Offline</div></div>
+    </div>
+    <div class="snack-filter">
+      <button class="filter-btn active" onclick="filterSnacks('all',this)">All</button>
+      <button class="filter-btn" onclick="filterSnacks('LOW',this)">🟢 Low risk</button>
+      <button class="filter-btn" onclick="filterSnacks('MODERATE',this)">🟡 Moderate</button>
+      <button class="filter-btn" onclick="filterSnacks('HIGH',this)">🔴 High risk</button>
+    </div>
+    <div id="snack-list"></div>
+  </div>
+
+  <!-- HISTORY TAB -->
+  <div class="panel" id="panel-history" role="tabpanel" aria-labelledby="tabbtn-history">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+      <p style="font-size:13px;color:var(--gray);">Saved on this device only — never leaves your browser.</p>
+      <button class="btn small" onclick="clearHistory()">🗑 Clear all</button>
+    </div>
+    <div id="history-list"></div>
+  </div>
+
+  <div class="error-box" id="error-box" role="alert"></div>
+  <div id="result-area" aria-live="polite"></div>
+</main>
+
+<footer>
+  <button onclick="openModal('disclaimer-modal')">Disclaimer</button>
+  <button onclick="openModal('privacy-modal')">Privacy Policy</button>
+  <button onclick="openModal('about-modal')">About this dataset</button>
+</footer>
+
+<!-- DISCLAIMER MODAL -->
+<div class="modal-overlay" id="disclaimer-modal" role="dialog" aria-modal="true" aria-labelledby="disclaimer-title">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('disclaimer-modal')" aria-label="Close">✕</button>
+    <h2 id="disclaimer-title">Disclaimer</h2>
+    <p>This app provides <strong>general informational content only</strong>. It is not medical, dietary, or professional advice, and it is not a substitute for consulting a doctor, dietitian, or other qualified professional.</p>
+    <p>Ingredient risk levels (safe / caution / harmful) reflect general food-safety guidance from public sources such as FSSAI, WHO/IARC, and EFSA. For some ingredients (e.g. MSG, artificial sweeteners, certain preservatives and colours), <strong>health authorities disagree or the evidence is still evolving</strong> — these are marked "disputed" rather than given an absolute verdict.</p>
+    <p>All ingredients discussed here are legally permitted for sale in food products in India (and most jurisdictions) at approved levels. A "caution" or "harmful" flag reflects general dietary guidance, not a claim that the product is illegal or unsafe at the regulated dose.</p>
+    <p>OCR (photo text reading) can misread labels, especially on curved, glossy, or low-light packaging. Always double check flagged ingredients against the physical label.</p>
+    <p>If you have allergies, a medical condition, or are pregnant or nursing, consult a healthcare professional before making dietary decisions based on this tool.</p>
+  </div>
+</div>
+
+<!-- PRIVACY MODAL -->
+<div class="modal-overlay" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('privacy-modal')" aria-label="Close">✕</button>
+    <h2 id="privacy-title">Privacy Policy</h2>
+    <h3>What stays on your device</h3>
+    <p>Everything: photos you upload or capture, OCR text, typed ingredient lists, and your scan history. None of it is uploaded anywhere. Analysis runs entirely in your browser using a local ingredient database.</p>
+    <h3>Camera</h3>
+    <p>If you use the camera feature, the video stream is only used locally to let you capture a still frame — it is never recorded or transmitted.</p>
+    <h3>The one exception: OCR library download</h3>
+    <p>The first time you use Photo mode, your browser downloads the Tesseract.js OCR library from a public CDN (jsDelivr). That download itself is a normal web request to the CDN (so the CDN operator sees a request from your IP, like loading any web page), but no image or ingredient data is sent anywhere. The Manual and Snacks tabs work with zero network requests.</p>
+    <h3>Local storage</h3>
+    <p>Scan history is saved using your browser's local storage so it's available next time you open the app. You can clear it anytime from the History tab or by clearing your browser's site data.</p>
+    <h3>Analytics / tracking</h3>
+    <p>None. No cookies, no analytics, no third-party trackers.</p>
+  </div>
+</div>
+
+<!-- ABOUT / DATASET MODAL -->
+<div class="modal-overlay" id="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-title">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('about-modal')" aria-label="Close">✕</button>
+    <h2 id="about-title">About this dataset</h2>
+    <div id="about-content"><p>Loading…</p></div>
+    <h3>Report an issue</h3>
+    <p>Spotted a wrong verdict, a missing ingredient, or a bad source? Use the "Report" link under any ingredient in a result, or email the details below.</p>
+    <div class="modal-actions">
+      <a class="btn small" href="mailto:feedback@example.com?subject=Ingredient%20Checker%20-%20data%20correction">✉️ Email feedback</a>
+    </div>
+  </div>
+</div>
+
+<script src="js/engine.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

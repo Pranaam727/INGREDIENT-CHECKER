@@ -1,0 +1,3396 @@
+{
+  "acesulfame k": {
+    "s": "caution",
+    "r": "Artificial sweetener — some evidence of health concerns.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "acesulfame potassium": {
+    "s": "caution",
+    "r": "Artificial sweetener — often used with aspartame.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "acetic acid": {
+    "s": "safe",
+    "r": "Vinegar — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "agar agar": {
+    "s": "safe",
+    "r": "Plant-based gelatin alternative, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "ajwain": {
+    "s": "safe",
+    "r": "Carom seeds — good for digestion.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "allura red": {
+    "s": "harmful",
+    "r": "INS 129 — hyperactivity concern.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "almonds": {
+    "s": "safe",
+    "r": "Healthy nut, good fats and Vitamin E.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "amchur": {
+    "s": "safe",
+    "r": "Dried mango powder — natural souring agent.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "annatto": {
+    "s": "safe",
+    "r": "Natural orange colour from seeds, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "anticaking agent": {
+    "s": "caution",
+    "r": "Prevents clumping — type varies; generally safe in small amounts.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "apple": {
+    "s": "safe",
+    "r": "Natural fruit, fibre-rich.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "apricots": {
+    "s": "safe",
+    "r": "Dried fruit, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "arrowroot": {
+    "s": "safe",
+    "r": "Natural starch, easily digestible.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "artificial color": {
+    "s": "harmful",
+    "r": "Synthetic dyes — linked to hyperactivity.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "artificial colour": {
+    "s": "harmful",
+    "r": "Synthetic dyes — linked to hyperactivity and allergic reactions.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "artificial flavor": {
+    "s": "caution",
+    "r": "Synthetic flavouring — may cause reactions in sensitive people.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "artificial flavour": {
+    "s": "caution",
+    "r": "Synthetic flavouring — not fully disclosed; may cause reactions.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "asafoetida": {
+    "s": "safe",
+    "r": "Traditional spice, digestive benefits.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "ascorbic acid": {
+    "s": "safe",
+    "r": "Vitamin C — natural antioxidant, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "aspartame": {
+    "s": "caution",
+    "r": "WHO flagged as possibly carcinogenic (2023). Avoid in large amounts.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "bajra flour": {
+    "s": "safe",
+    "r": "Pearl millet flour — nutritious.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "baking powder": {
+    "s": "safe",
+    "r": "Leavening agent, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "baking soda": {
+    "s": "safe",
+    "r": "Sodium bicarbonate — leavening, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "banana": {
+    "s": "safe",
+    "r": "Natural fruit, potassium-rich.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "bay leaf": {
+    "s": "safe",
+    "r": "Tej patta — safe flavouring.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "beeswax": {
+    "s": "safe",
+    "r": "Natural wax, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "beetroot": {
+    "s": "safe",
+    "r": "Rich in nitrates, heart-healthy.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "benzoic acid": {
+    "s": "harmful",
+    "r": "Same benzene-forming concern.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "besan": {
+    "s": "safe",
+    "r": "Chickpea flour — high protein, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "beta carotene": {
+    "s": "safe",
+    "r": "Provitamin A — natural colour, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "bha": {
+    "s": "harmful",
+    "r": "Butylated hydroxyanisole — possible carcinogen.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "bht": {
+    "s": "harmful",
+    "r": "Butylated hydroxytoluene — possible carcinogen.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "biotin": {
+    "s": "safe",
+    "r": "B7 — essential vitamin.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "black pepper": {
+    "s": "safe",
+    "r": "Antioxidants; enhances curcumin absorption.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "black salt": {
+    "s": "caution",
+    "r": "High sodium; sulphur compounds.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "brilliant blue": {
+    "s": "caution",
+    "r": "INS 133 — generally safe in small amounts.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "brown sugar": {
+    "s": "caution",
+    "r": "Marginally more minerals than white; still high sugar.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "butter": {
+    "s": "caution",
+    "r": "Saturated fat; fine in moderation.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "calcium": {
+    "s": "safe",
+    "r": "Essential for bones.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "calcium chloride": {
+    "s": "safe",
+    "r": "Food firming agent, safe in small amounts.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "calcium citrate": {
+    "s": "safe",
+    "r": "Calcium supplement, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "calcium propionate": {
+    "s": "caution",
+    "r": "Preservative in bread — some link to behavioural issues in children.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "calcium sorbate": {
+    "s": "safe",
+    "r": "Preservative, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "cane sugar": {
+    "s": "caution",
+    "r": "Refined sugar; empty calories.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "canola oil": {
+    "s": "safe",
+    "r": "Low saturated fat, heart-friendly.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "caramel colour": {
+    "s": "caution",
+    "r": "Class IV caramel contains 4-MEI — possible carcinogen.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "caramel flavour": {
+    "s": "caution",
+    "r": "Depends on type; some contain concerning compounds.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "carbon dioxide": {
+    "s": "safe",
+    "r": "CO2 — carbonation gas, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "cardamom": {
+    "s": "safe",
+    "r": "Aromatic spice, digestive benefits.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "carnauba wax": {
+    "s": "safe",
+    "r": "Natural plant wax, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "carom seeds": {
+    "s": "safe",
+    "r": "Ajwain — digestive benefits.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "carrageenan": {
+    "s": "caution",
+    "r": "Seaweed extract — controversial; some studies link to gut inflammation.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "carrot": {
+    "s": "safe",
+    "r": "Rich in beta-carotene, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "casein": {
+    "s": "safe",
+    "r": "Milk protein, slow-digesting, safe.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "cashews": {
+    "s": "safe",
+    "r": "Nutritious nut, good fats.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "cellulose": {
+    "s": "safe",
+    "r": "Plant fibre, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "chaat masala": {
+    "s": "safe",
+    "r": "Spice blend — generally safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "chana dal": {
+    "s": "safe",
+    "r": "Split chickpea — high fibre, protein.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "chat masala": {
+    "s": "safe",
+    "r": "Spice blend with amchur — generally safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "cheese powder": {
+    "s": "caution",
+    "r": "Processed cheese — high sodium, artificial additives.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "chia seeds": {
+    "s": "safe",
+    "r": "High fibre and omega-3, very nutritious.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "chickpea flour": {
+    "s": "safe",
+    "r": "High protein, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "chilli": {
+    "s": "safe",
+    "r": "Natural spice — antioxidant, metabolism boost.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "chilli powder": {
+    "s": "safe",
+    "r": "Natural spice, antioxidant capsaicin.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "chocolate": {
+    "s": "safe",
+    "r": "Natural cacao product, safe in moderation.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "cinnamon": {
+    "s": "safe",
+    "r": "Anti-inflammatory, helps blood sugar regulation.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "citric acid": {
+    "s": "safe",
+    "r": "Natural preservative found in citrus.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "cloves": {
+    "s": "safe",
+    "r": "Antioxidant-rich spice.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "cocoa": {
+    "s": "safe",
+    "r": "Natural cacao, antioxidants present.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "cocoa butter": {
+    "s": "caution",
+    "r": "Saturated fat from cacao; fine in moderation.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "cocoa powder": {
+    "s": "safe",
+    "r": "Natural cacao, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "coconut": {
+    "s": "safe",
+    "r": "Natural fruit; flesh and water are nutritious.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "coconut oil": {
+    "s": "caution",
+    "r": "High saturated fat; moderate use okay.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "coconut powder": {
+    "s": "safe",
+    "r": "Dried coconut, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "coriander": {
+    "s": "safe",
+    "r": "Natural herb, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "corn flour": {
+    "s": "safe",
+    "r": "Common thickener, safe in small amounts.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "corn meal": {
+    "s": "safe",
+    "r": "Ground corn, whole grain form, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "corn oil": {
+    "s": "caution",
+    "r": "Often GMO; high omega-6.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "corn starch": {
+    "s": "safe",
+    "r": "Refined starch from corn, safe in small amounts.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "corn syrup": {
+    "s": "caution",
+    "r": "High glycemic, adds empty calories.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "cottonseed oil": {
+    "s": "caution",
+    "r": "High omega-6; often GMO and heavily refined.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "cranberries": {
+    "s": "caution",
+    "r": "Often sweetened with sugar when dried.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "cream": {
+    "s": "caution",
+    "r": "High saturated fat; fine in moderation.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "cumin": {
+    "s": "safe",
+    "r": "Digestive benefits, traditional spice.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "curd": {
+    "s": "safe",
+    "r": "Fermented dairy, probiotic benefits.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "curry leaves": {
+    "s": "safe",
+    "r": "Rich in antioxidants, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "cyclamate": {
+    "s": "harmful",
+    "r": "Banned in USA; possible carcinogen.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "dal": {
+    "s": "safe",
+    "r": "Lentils — highly nutritious.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "dalchini": {
+    "s": "safe",
+    "r": "Cinnamon — beneficial spice.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "dalda": {
+    "s": "harmful",
+    "r": "Hydrogenated fat — high trans fat, avoid.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "dates": {
+    "s": "safe",
+    "r": "Natural fruit, high fibre.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "desiccated coconut": {
+    "s": "safe",
+    "r": "Dried coconut, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "dextrin": {
+    "s": "caution",
+    "r": "Processed starch derivative, high glycemic index.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "dextrose": {
+    "s": "caution",
+    "r": "Simple sugar — rapid blood glucose spike.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "dhania": {
+    "s": "safe",
+    "r": "Coriander — natural spice.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "diacetyl": {
+    "s": "harmful",
+    "r": "Artificial butter flavour — linked to lung disease in workers.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "dried herbs": {
+    "s": "safe",
+    "r": "Natural herbs, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "dry mango powder": {
+    "s": "safe",
+    "r": "Natural flavouring, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "edible vegetable oil": {
+    "s": "caution",
+    "r": "Unspecified oil — quality varies; often palm/palmolein.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "egg": {
+    "s": "safe",
+    "r": "Natural protein source; allergen for some.",
+    "allergens": [
+      "egg"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "egg white": {
+    "s": "safe",
+    "r": "Protein-rich, safe.",
+    "allergens": [
+      "egg"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "egg yolk": {
+    "s": "caution",
+    "r": "High cholesterol; safe in moderation.",
+    "allergens": [
+      "egg"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "elaichi": {
+    "s": "safe",
+    "r": "Cardamom — safe and aromatic.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "erythritol": {
+    "s": "safe",
+    "r": "Sugar alcohol — well-tolerated, low calorie.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "fennel": {
+    "s": "safe",
+    "r": "Digestive spice, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "fenugreek": {
+    "s": "safe",
+    "r": "Blood sugar regulating properties.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "figs": {
+    "s": "safe",
+    "r": "Dried fruit, high fibre.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "flax seeds": {
+    "s": "safe",
+    "r": "Excellent omega-3 source.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "flaxseed": {
+    "s": "safe",
+    "r": "Rich in omega-3, very healthy.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "folic acid": {
+    "s": "safe",
+    "r": "B9 — essential especially in pregnancy.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "fructose": {
+    "s": "caution",
+    "r": "Excess fructose linked to fatty liver disease.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "fumaric acid": {
+    "s": "safe",
+    "r": "Naturally occurring acid, safe in food amounts.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "garam masala": {
+    "s": "safe",
+    "r": "Mixed warm spices — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "garlic": {
+    "s": "safe",
+    "r": "Antimicrobial, heart-healthy.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "garlic powder": {
+    "s": "safe",
+    "r": "Dehydrated garlic, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "gelatin": {
+    "s": "caution",
+    "r": "Animal-derived; not suitable for vegetarians.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "ghee": {
+    "s": "caution",
+    "r": "Clarified butter — high saturated fat, traditional.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "ginger": {
+    "s": "safe",
+    "r": "Anti-inflammatory, digestive aid.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "ginger powder": {
+    "s": "safe",
+    "r": "Anti-inflammatory properties.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "glucose": {
+    "s": "caution",
+    "r": "Simple sugar, fast blood sugar spike.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "glucose syrup": {
+    "s": "caution",
+    "r": "High glycemic, highly processed.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "gram flour": {
+    "s": "safe",
+    "r": "Chickpea flour — nutritious.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "green chilli": {
+    "s": "safe",
+    "r": "Natural, rich in Vitamin C.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "groundnut oil": {
+    "s": "safe",
+    "r": "Common Indian cooking oil, safe.",
+    "allergens": [
+      "peanut"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "groundnuts": {
+    "s": "safe",
+    "r": "Nutritious; allergen for some.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "guar gum": {
+    "s": "safe",
+    "r": "Natural gum from guar beans, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "gur": {
+    "s": "safe",
+    "r": "Jaggery — unrefined sugar, trace minerals.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "haldi": {
+    "s": "safe",
+    "r": "Turmeric — anti-inflammatory.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "hazelnuts": {
+    "s": "safe",
+    "r": "Nutritious nut, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "high fructose corn syrup": {
+    "s": "harmful",
+    "r": "Linked to obesity, fatty liver, metabolic syndrome.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "hing": {
+    "s": "safe",
+    "r": "Asafoetida — digestive spice.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "honey": {
+    "s": "safe",
+    "r": "Natural sweetener with antioxidants; still high sugar.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "hydrogenated vegetable oil": {
+    "s": "harmful",
+    "r": "Trans fats — strongly linked to heart disease. Avoid.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "hydrolysed groundnut protein": {
+    "s": "caution",
+    "r": "Contains free glutamates, processed.",
+    "allergens": [
+      "peanut"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "hydrolysed soy protein": {
+    "s": "caution",
+    "r": "Processed soy with free glutamates.",
+    "allergens": [
+      "soy"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "hydrolysed vegetable protein": {
+    "s": "caution",
+    "r": "Contains free glutamates (MSG-like). Highly processed.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "imli": {
+    "s": "safe",
+    "r": "Tamarind — natural and safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "indigo carmine": {
+    "s": "caution",
+    "r": "INS 132 — some adverse reactions.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "ins 100": {
+    "s": "safe",
+    "r": "Curcumin (turmeric) — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 101": {
+    "s": "safe",
+    "r": "Riboflavin (Vitamin B2) — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 102": {
+    "s": "harmful",
+    "r": "Tartrazine — hyperactivity in children, allergic reactions.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 104": {
+    "s": "caution",
+    "r": "Quinoline Yellow — synthetic; restricted in some countries.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 107": {
+    "s": "caution",
+    "r": "Yellow 2G — banned in some countries.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 110": {
+    "s": "harmful",
+    "r": "Sunset Yellow — linked to hyperactivity, possible carcinogen.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 120": {
+    "s": "caution",
+    "r": "Cochineal/Carmine — from insects; allergen for some.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 122": {
+    "s": "harmful",
+    "r": "Azorubine — synthetic dye, allergic reactions.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 123": {
+    "s": "harmful",
+    "r": "Amaranth dye — banned in USA; cancer concern.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 124": {
+    "s": "harmful",
+    "r": "Ponceau 4R — artificial colour, possible allergen.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 127": {
+    "s": "harmful",
+    "r": "Erythrosine — linked to thyroid issues.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 128": {
+    "s": "harmful",
+    "r": "Red 2G — banned in several countries.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 129": {
+    "s": "harmful",
+    "r": "Allura Red — linked to hyperactivity in children.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 131": {
+    "s": "harmful",
+    "r": "Patent Blue — banned in some countries.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 132": {
+    "s": "caution",
+    "r": "Indigo carmine — some adverse reactions reported.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 133": {
+    "s": "caution",
+    "r": "Brilliant Blue — generally safe in small amounts.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 140": {
+    "s": "safe",
+    "r": "Chlorophylls — natural green colour, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 141": {
+    "s": "safe",
+    "r": "Copper chlorophylls — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 142": {
+    "s": "caution",
+    "r": "Green S — synthetic; banned in some countries.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 143": {
+    "s": "caution",
+    "r": "Fast Green — synthetic colour.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 150a": {
+    "s": "safe",
+    "r": "Plain caramel — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 150d": {
+    "s": "caution",
+    "r": "Sulphite ammonia caramel — 4-MEI concern.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 151": {
+    "s": "caution",
+    "r": "Brilliant Black — synthetic; banned in some countries.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 153": {
+    "s": "safe",
+    "r": "Carbon black — vegetable carbon, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 155": {
+    "s": "caution",
+    "r": "Brown HT — synthetic colour.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 160a": {
+    "s": "safe",
+    "r": "Beta-carotene — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 160b": {
+    "s": "safe",
+    "r": "Annatto — natural colour, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 160c": {
+    "s": "safe",
+    "r": "Paprika extract — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 161b": {
+    "s": "safe",
+    "r": "Lutein — natural carotenoid, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 162": {
+    "s": "safe",
+    "r": "Beetroot red — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 163": {
+    "s": "safe",
+    "r": "Anthocyanins — natural, antioxidant-rich.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 170": {
+    "s": "safe",
+    "r": "Calcium carbonate — mineral, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 171": {
+    "s": "caution",
+    "r": "Titanium dioxide — possible carcinogen; banned in EU (2022).",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 172": {
+    "s": "caution",
+    "r": "Iron oxides — safe as colours in food.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 200": {
+    "s": "safe",
+    "r": "Sorbic acid — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 201": {
+    "s": "safe",
+    "r": "Sodium sorbate — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 202": {
+    "s": "safe",
+    "r": "Potassium sorbate — safe.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 210": {
+    "s": "harmful",
+    "r": "Benzoic acid — benzene concern.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 211": {
+    "s": "harmful",
+    "r": "Sodium benzoate — forms benzene with Vitamin C.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 212": {
+    "s": "harmful",
+    "r": "Potassium benzoate — benzene concern.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 220": {
+    "s": "harmful",
+    "r": "Sulphur dioxide — asthma trigger.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 221": {
+    "s": "harmful",
+    "r": "Sodium sulphite — asthma risk.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 222": {
+    "s": "harmful",
+    "r": "Sodium bisulphite — asthma risk.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 223": {
+    "s": "harmful",
+    "r": "Sodium metabisulphite — potent asthma trigger.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 224": {
+    "s": "harmful",
+    "r": "Potassium metabisulphite — asthma risk.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 249": {
+    "s": "harmful",
+    "r": "Potassium nitrite — carcinogen risk.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 250": {
+    "s": "harmful",
+    "r": "Sodium nitrite — forms carcinogenic nitrosamines.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 251": {
+    "s": "harmful",
+    "r": "Sodium nitrate — colorectal cancer link.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 252": {
+    "s": "harmful",
+    "r": "Potassium nitrate — same cancer concern.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 260": {
+    "s": "safe",
+    "r": "Acetic acid — vinegar, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 270": {
+    "s": "safe",
+    "r": "Lactic acid — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 280": {
+    "s": "caution",
+    "r": "Propionic acid — behavioural concerns in children.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 281": {
+    "s": "caution",
+    "r": "Sodium propionate — same.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 282": {
+    "s": "caution",
+    "r": "Calcium propionate — same.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 296": {
+    "s": "safe",
+    "r": "Malic acid — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 300": {
+    "s": "safe",
+    "r": "Ascorbic acid (Vitamin C) — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 301": {
+    "s": "safe",
+    "r": "Sodium ascorbate — safe Vitamin C form.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 302": {
+    "s": "safe",
+    "r": "Calcium ascorbate — safe Vitamin C form.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 304": {
+    "s": "safe",
+    "r": "Fatty acid esters of ascorbic acid — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 306": {
+    "s": "safe",
+    "r": "Tocopherols (Vitamin E) — natural antioxidant, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 307": {
+    "s": "safe",
+    "r": "Alpha-tocopherol (Vitamin E) — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 308": {
+    "s": "safe",
+    "r": "Gamma-tocopherol — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 309": {
+    "s": "safe",
+    "r": "Delta-tocopherol — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 310": {
+    "s": "caution",
+    "r": "Propyl gallate — synthetic antioxidant; possible health concerns.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 311": {
+    "s": "caution",
+    "r": "Octyl gallate — synthetic; possible allergen.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 312": {
+    "s": "caution",
+    "r": "Dodecyl gallate — synthetic; possible allergen.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 315": {
+    "s": "caution",
+    "r": "Erythorbic acid — safe in small amounts.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 316": {
+    "s": "caution",
+    "r": "Sodium erythorbate — antioxidant; large amounts possibly harmful.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 319": {
+    "s": "caution",
+    "r": "TBHQ — synthetic antioxidant; controversial.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 320": {
+    "s": "harmful",
+    "r": "BHA — possible carcinogen, endocrine disruptor.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 321": {
+    "s": "harmful",
+    "r": "BHT — possible carcinogen.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 322": {
+    "s": "safe",
+    "r": "Lecithin — natural emulsifier, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 330": {
+    "s": "safe",
+    "r": "Citric acid — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 331": {
+    "s": "safe",
+    "r": "Sodium citrate — safe acidity regulator.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 332": {
+    "s": "safe",
+    "r": "Potassium citrate — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 333": {
+    "s": "safe",
+    "r": "Calcium citrate — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 334": {
+    "s": "safe",
+    "r": "Tartaric acid — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 336": {
+    "s": "safe",
+    "r": "Potassium tartrate — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 338": {
+    "s": "caution",
+    "r": "Phosphoric acid — excess harms bone density.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 339": {
+    "s": "caution",
+    "r": "Sodium phosphate — excess harms kidneys.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 340": {
+    "s": "caution",
+    "r": "Potassium phosphate — excess harms kidneys.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 400": {
+    "s": "safe",
+    "r": "Alginic acid — natural seaweed extract, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 401": {
+    "s": "safe",
+    "r": "Sodium alginate — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 404": {
+    "s": "safe",
+    "r": "Calcium alginate — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 406": {
+    "s": "safe",
+    "r": "Agar — plant-based, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 407": {
+    "s": "caution",
+    "r": "Carrageenan — controversial; gut inflammation in some studies.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 410": {
+    "s": "safe",
+    "r": "Locust bean gum — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 412": {
+    "s": "safe",
+    "r": "Guar gum — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 414": {
+    "s": "safe",
+    "r": "Acacia gum — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 415": {
+    "s": "safe",
+    "r": "Xanthan gum — natural fermentation product, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 416": {
+    "s": "safe",
+    "r": "Karaya gum — natural, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 433": {
+    "s": "caution",
+    "r": "Polysorbate 80 — emulsifier; may disrupt gut microbiome.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 435": {
+    "s": "caution",
+    "r": "Polysorbate 60 — emulsifier; gut microbiome concern.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 440": {
+    "s": "safe",
+    "r": "Pectin — natural fruit fibre, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 450": {
+    "s": "caution",
+    "r": "Diphosphate — raises phosphorus; kidney concern.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 451": {
+    "s": "caution",
+    "r": "Triphosphate — excess harmful for kidneys.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 452": {
+    "s": "caution",
+    "r": "Polyphosphate — processed food additive.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 460": {
+    "s": "safe",
+    "r": "Cellulose — natural plant fibre, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 466": {
+    "s": "safe",
+    "r": "Carboxymethylcellulose — synthetic fibre, generally safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 471": {
+    "s": "caution",
+    "r": "Mono and diglycerides — semi-synthetic emulsifier; may contain trans fats.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 472e": {
+    "s": "caution",
+    "r": "DATEM — emulsifier used in baked goods; generally safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 481": {
+    "s": "safe",
+    "r": "Sodium stearoyl lactylate — emulsifier, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 482": {
+    "s": "safe",
+    "r": "Calcium stearoyl lactylate — emulsifier, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 500": {
+    "s": "safe",
+    "r": "Sodium carbonate — leavening agent, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 501": {
+    "s": "safe",
+    "r": "Potassium carbonate — leavening agent, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 503": {
+    "s": "safe",
+    "r": "Ammonium carbonate — leavening, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 504": {
+    "s": "safe",
+    "r": "Magnesium carbonate — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 551": {
+    "s": "safe",
+    "r": "Silicon dioxide — anti-caking, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 552": {
+    "s": "safe",
+    "r": "Calcium silicate — anti-caking, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 553": {
+    "s": "safe",
+    "r": "Magnesium silicate — anti-caking, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 553b": {
+    "s": "caution",
+    "r": "Talc — see above.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 554": {
+    "s": "safe",
+    "r": "Sodium aluminosilicate — anti-caking, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 620": {
+    "s": "caution",
+    "r": "Glutamic acid — safe in food amounts.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 621": {
+    "s": "caution",
+    "r": "MSG — see above.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 622": {
+    "s": "caution",
+    "r": "Monopotassium glutamate — MSG variant.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 627": {
+    "s": "caution",
+    "r": "Disodium guanylate — flavour enhancer; avoid with gout.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 628": {
+    "s": "caution",
+    "r": "Dipotassium guanylate — similar to INS 627.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 629": {
+    "s": "caution",
+    "r": "Calcium guanylate — similar to INS 627.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 631": {
+    "s": "caution",
+    "r": "Disodium inosinate — flavour enhancer; avoid with gout.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 634": {
+    "s": "caution",
+    "r": "Calcium inosinate — similar to INS 631.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 635": {
+    "s": "caution",
+    "r": "Disodium ribonucleotides — combined flavour enhancer.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 636": {
+    "s": "caution",
+    "r": "Maltol — natural flavour enhancer, generally safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 637": {
+    "s": "caution",
+    "r": "Ethyl maltol — synthetic flavour enhancer.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 950": {
+    "s": "caution",
+    "r": "Acesulfame K — safety debated.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 951": {
+    "s": "caution",
+    "r": "Aspartame — possibly carcinogenic (WHO 2023).",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 952": {
+    "s": "harmful",
+    "r": "Cyclamate — banned in USA; possible carcinogen.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 954": {
+    "s": "caution",
+    "r": "Saccharin — long-term safety debated.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "ins 955": {
+    "s": "caution",
+    "r": "Sucralose — may disrupt gut microbiome.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "invert sugar": {
+    "s": "caution",
+    "r": "Mixture of glucose and fructose.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "invert syrup": {
+    "s": "caution",
+    "r": "Processed sugar — fast blood sugar spike.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "iodine": {
+    "s": "safe",
+    "r": "Essential for thyroid function.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "iodised salt": {
+    "s": "caution",
+    "r": "Necessary iodine but snacks often have excess sodium.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "iron": {
+    "s": "safe",
+    "r": "Essential mineral.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "jaggery": {
+    "s": "safe",
+    "r": "Unrefined sugar with trace minerals — better than refined.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "jeera": {
+    "s": "safe",
+    "r": "Cumin — digestive and safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "jowar flour": {
+    "s": "safe",
+    "r": "Sorghum flour — good nutrition profile.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "kala namak": {
+    "s": "caution",
+    "r": "Sulphur-rich salt — okay in small amounts.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "kali mirch": {
+    "s": "safe",
+    "r": "Black pepper — safe spice.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "khus khus": {
+    "s": "safe",
+    "r": "Poppy seeds — safe in food amounts.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "kishmish": {
+    "s": "safe",
+    "r": "Raisins — natural dried fruit.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "kokum": {
+    "s": "safe",
+    "r": "Natural souring agent from Garcinia.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "lactic acid": {
+    "s": "safe",
+    "r": "Natural acid from fermentation, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "lactose": {
+    "s": "caution",
+    "r": "Milk sugar — may cause issues for lactose-intolerant people.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "lard": {
+    "s": "caution",
+    "r": "Animal fat — high saturated fat.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "laung": {
+    "s": "safe",
+    "r": "Cloves — safe spice.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "lecithin": {
+    "s": "safe",
+    "r": "Natural emulsifier, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "lemon": {
+    "s": "safe",
+    "r": "Natural Vitamin C source.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "lemon powder": {
+    "s": "safe",
+    "r": "Natural citrus powder, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "lentils": {
+    "s": "safe",
+    "r": "High protein and fibre, very nutritious.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "lime": {
+    "s": "safe",
+    "r": "Natural citrus, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "locust bean gum": {
+    "s": "safe",
+    "r": "Natural thickener, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "lysozyme": {
+    "s": "safe",
+    "r": "Natural enzyme preservative.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "macadamia": {
+    "s": "safe",
+    "r": "Nutritious nut, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "mace": {
+    "s": "safe",
+    "r": "From nutmeg fruit — safe in food amounts.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "magnesium": {
+    "s": "safe",
+    "r": "Essential mineral.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "magnesium carbonate": {
+    "s": "safe",
+    "r": "Mineral supplement, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "maida": {
+    "s": "caution",
+    "r": "Very refined wheat flour — low nutrients, high glycemic index.",
+    "allergens": [
+      "gluten"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "maize flour": {
+    "s": "safe",
+    "r": "Ground maize — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "malic acid": {
+    "s": "safe",
+    "r": "Natural acid from apples, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "maltodextrin": {
+    "s": "caution",
+    "r": "Higher glycemic than table sugar; spikes blood glucose.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "maltose": {
+    "s": "caution",
+    "r": "Malt sugar — high glycemic index.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "mango": {
+    "s": "safe",
+    "r": "Natural fruit, Vitamin A and C.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "mango powder": {
+    "s": "safe",
+    "r": "Natural fruit powder, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "mannitol": {
+    "s": "caution",
+    "r": "Sugar alcohol — laxative effect in large amounts.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "maple syrup": {
+    "s": "caution",
+    "r": "Natural but high sugar.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "margarine": {
+    "s": "caution",
+    "r": "May contain trans fats; check label.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "masoor dal": {
+    "s": "safe",
+    "r": "Red lentil — iron-rich, nutritious.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "methi": {
+    "s": "safe",
+    "r": "Fenugreek — beneficial for blood sugar.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "methylcellulose": {
+    "s": "safe",
+    "r": "Dietary fibre, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "milk": {
+    "s": "safe",
+    "r": "Natural dairy, good calcium source.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "milk solids": {
+    "s": "safe",
+    "r": "Dairy derivative, safe.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "millet flour": {
+    "s": "safe",
+    "r": "Nutritious grain, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "mishri": {
+    "s": "caution",
+    "r": "Rock sugar — still pure sucrose.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "mixed spices": {
+    "s": "safe",
+    "r": "Natural spice blend, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "modified corn starch": {
+    "s": "caution",
+    "r": "Processed starch — may be GMO-derived.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "modified starch": {
+    "s": "caution",
+    "r": "Chemically altered starch — highly processed.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "mono and diglycerides": {
+    "s": "caution",
+    "r": "Semi-synthetic emulsifier; may contain small amounts of trans fats.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "monosodium glutamate": {
+    "s": "caution",
+    "r": "Flavour enhancer — generally safe; some sensitivity reported.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "moong dal": {
+    "s": "safe",
+    "r": "Split green gram — high protein, very nutritious.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "msg": {
+    "s": "caution",
+    "r": "Monosodium glutamate — safe for most; some report headaches.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "mustard oil": {
+    "s": "safe",
+    "r": "Traditional Indian oil with beneficial compounds.",
+    "allergens": [
+      "mustard"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "mustard seeds": {
+    "s": "safe",
+    "r": "Natural spice with antioxidants.",
+    "allergens": [
+      "mustard"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "natamycin": {
+    "s": "safe",
+    "r": "Natural antifungal, safe in food.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "natural color": {
+    "s": "safe",
+    "r": "From natural sources — generally safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "natural colour": {
+    "s": "safe",
+    "r": "From natural sources — generally safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "natural flavor": {
+    "s": "safe",
+    "r": "Derived from natural sources, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "natural flavour": {
+    "s": "safe",
+    "r": "Derived from natural sources, generally safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "neotame": {
+    "s": "caution",
+    "r": "Artificial sweetener, derived from aspartame.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "niacin": {
+    "s": "safe",
+    "r": "Vitamin B3 — essential nutrient.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "nisin": {
+    "s": "safe",
+    "r": "Natural antimicrobial, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "nitrogen": {
+    "s": "safe",
+    "r": "Inert gas used in packaging, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "nutmeg": {
+    "s": "caution",
+    "r": "Safe in food amounts; toxic in very large quantities.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "oat flour": {
+    "s": "safe",
+    "r": "Whole grain, high fibre.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "oats": {
+    "s": "safe",
+    "r": "Whole grain, high fibre and beta-glucan.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "olive oil": {
+    "s": "safe",
+    "r": "Rich in healthy monounsaturated fats.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "onion": {
+    "s": "safe",
+    "r": "Natural vegetable, prebiotic.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "onion powder": {
+    "s": "safe",
+    "r": "Dehydrated onion, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "palm kernel oil": {
+    "s": "harmful",
+    "r": "Very high saturated fat, worse than palm oil.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "palm oil": {
+    "s": "caution",
+    "r": "High saturated fat; use sparingly.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "palm olein": {
+    "s": "caution",
+    "r": "Liquid fraction of palm oil, high saturated fat.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "palmolein oil": {
+    "s": "caution",
+    "r": "High saturated fat — raises LDL cholesterol.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "pantothenic acid": {
+    "s": "safe",
+    "r": "Vitamin B5 — essential.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "paprika": {
+    "s": "safe",
+    "r": "Natural spice from peppers, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "paprika extract": {
+    "s": "safe",
+    "r": "Natural colour from paprika, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "partially hydrogenated oil": {
+    "s": "harmful",
+    "r": "Trans fats — banned in many countries.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "pav bhaji masala": {
+    "s": "safe",
+    "r": "Spice blend — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "peanut oil": {
+    "s": "safe",
+    "r": "Stable oil with good fat profile.",
+    "allergens": [
+      "peanut"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "peanuts": {
+    "s": "safe",
+    "r": "Good protein and fat — common allergen, check if allergic.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "pectin": {
+    "s": "safe",
+    "r": "Natural fibre from fruit peel, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "pepper": {
+    "s": "safe",
+    "r": "Natural spice, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "phosphoric acid": {
+    "s": "caution",
+    "r": "Excess linked to bone density loss; common in colas.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "pine nuts": {
+    "s": "safe",
+    "r": "Nutritious nut, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "pistachios": {
+    "s": "safe",
+    "r": "Nutritious nut, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "poppy seeds": {
+    "s": "safe",
+    "r": "Nutritious seeds, safe in food amounts.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "potassium benzoate": {
+    "s": "harmful",
+    "r": "Same concern as sodium benzoate — forms benzene.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "potassium bromate": {
+    "s": "harmful",
+    "r": "Banned in many countries — linked to cancer; still used in some Indian breads.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "potassium chloride": {
+    "s": "safe",
+    "r": "Salt substitute — generally safe, good for heart health.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "potassium citrate": {
+    "s": "safe",
+    "r": "Safe mineral salt.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "potassium metabisulphite": {
+    "s": "harmful",
+    "r": "Sulphite preservative — asthma risk.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "potassium nitrate": {
+    "s": "harmful",
+    "r": "Same concern as sodium nitrate.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "potassium sorbate": {
+    "s": "safe",
+    "r": "Common preservative, generally safe.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "potato": {
+    "s": "safe",
+    "r": "Whole food, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "potato flour": {
+    "s": "safe",
+    "r": "Dehydrated potato, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "potato starch": {
+    "s": "safe",
+    "r": "Natural starch from potato, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "propionic acid": {
+    "s": "safe",
+    "r": "Natural preservative in some cheeses, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "prunes": {
+    "s": "safe",
+    "r": "Dried plum — good for digestion.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "pumpkin seeds": {
+    "s": "safe",
+    "r": "Rich in zinc and magnesium.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "ragi flour": {
+    "s": "safe",
+    "r": "Finger millet — rich in calcium.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "rai": {
+    "s": "safe",
+    "r": "Mustard seeds — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "raisins": {
+    "s": "safe",
+    "r": "Natural dried fruit, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "rasam powder": {
+    "s": "safe",
+    "r": "Spice blend — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "rava": {
+    "s": "safe",
+    "r": "Semolina — generally safe.",
+    "allergens": [
+      "gluten"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "raw sugar": {
+    "s": "caution",
+    "r": "Less processed than white sugar but still sugary.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "red chilli powder": {
+    "s": "safe",
+    "r": "Natural spice, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "refined sunflower oil": {
+    "s": "safe",
+    "r": "Good unsaturated fat profile.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "refined vegetable oil": {
+    "s": "caution",
+    "r": "Refining removes nutrients; type unclear.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "refined wheat flour": {
+    "s": "caution",
+    "r": "Highly refined, low fibre, spikes blood sugar.",
+    "allergens": [
+      "gluten"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "riboflavin": {
+    "s": "safe",
+    "r": "Vitamin B2 — essential.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "rice bran oil": {
+    "s": "safe",
+    "r": "Good balance of fats, heart-friendly.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "rice flour": {
+    "s": "safe",
+    "r": "Gluten-free grain flour, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "rice meal": {
+    "s": "safe",
+    "r": "Ground rice, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "rock salt": {
+    "s": "caution",
+    "r": "High sodium like regular salt.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "rolled oats": {
+    "s": "safe",
+    "r": "Whole grain, excellent for heart health.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "saccharin": {
+    "s": "caution",
+    "r": "Artificial sweetener; older studies linked to cancer in rats.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "sago": {
+    "s": "safe",
+    "r": "Tapioca pearls, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "salt": {
+    "s": "caution",
+    "r": "High sodium — excess raises blood pressure.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "sambar powder": {
+    "s": "safe",
+    "r": "South Indian spice blend — safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "saunf": {
+    "s": "safe",
+    "r": "Fennel — digestive benefits.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "sea salt": {
+    "s": "caution",
+    "r": "Same sodium content as table salt.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "selenium": {
+    "s": "safe",
+    "r": "Essential trace mineral.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "semolina": {
+    "s": "safe",
+    "r": "Coarse wheat, moderate glycemic index.",
+    "allergens": [
+      "gluten"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "sesame": {
+    "s": "safe",
+    "r": "Nutritious seeds with healthy fats.",
+    "allergens": [
+      "sesame"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "sesame seeds": {
+    "s": "safe",
+    "r": "Good source of calcium and healthy fats.",
+    "allergens": [
+      "sesame"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "shellac": {
+    "s": "caution",
+    "r": "Insect-derived coating — not suitable for vegans.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "shortening": {
+    "s": "harmful",
+    "r": "Often contains trans fats.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "skim milk powder": {
+    "s": "safe",
+    "r": "Low-fat dairy, safe.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "smoked paprika": {
+    "s": "safe",
+    "r": "Natural smoked spice.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "sodium acetate": {
+    "s": "safe",
+    "r": "Natural salt of acetic acid, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "sodium benzoate": {
+    "s": "harmful",
+    "r": "Forms cancer-causing benzene when combined with Vitamin C.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "sodium bicarbonate": {
+    "s": "safe",
+    "r": "Baking soda — leavening, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "sodium chloride": {
+    "s": "caution",
+    "r": "Table salt — high sodium intake harmful in excess.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "sodium citrate": {
+    "s": "safe",
+    "r": "Safe acidity regulator.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "sodium metabisulphite": {
+    "s": "harmful",
+    "r": "Potent sulphite — asthma risk.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "sodium nitrate": {
+    "s": "harmful",
+    "r": "Linked to colorectal cancer; used in processed meats.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "sodium nitrite": {
+    "s": "harmful",
+    "r": "Can form carcinogenic nitrosamines. Avoid.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "sodium propionate": {
+    "s": "caution",
+    "r": "Bread preservative — some behavioural concern in children.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "sodium sulphite": {
+    "s": "harmful",
+    "r": "Sulphite — can trigger asthma, severe in sensitive people.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "sorbic acid": {
+    "s": "safe",
+    "r": "Natural preservative, generally safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "sorbitol": {
+    "s": "caution",
+    "r": "Sugar alcohol — excess causes bloating and diarrhoea.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "sorghum flour": {
+    "s": "safe",
+    "r": "Gluten-free grain flour, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "soy flour": {
+    "s": "caution",
+    "r": "High protein but usually GMO; some have soy allergies.",
+    "allergens": [
+      "soy"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "soy lecithin": {
+    "s": "caution",
+    "r": "Safe but often from GMO soy; allergen for some.",
+    "allergens": [
+      "soy"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "soy protein": {
+    "s": "caution",
+    "r": "Often highly processed; GMO concerns; allergen.",
+    "allergens": [
+      "soy"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "soybean oil": {
+    "s": "caution",
+    "r": "Often GMO; high omega-6 may cause inflammation.",
+    "allergens": [
+      "soy"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "spices": {
+    "s": "safe",
+    "r": "Natural spices are beneficial and anti-inflammatory.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "spinach": {
+    "s": "safe",
+    "r": "Iron and folate-rich.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "star anise": {
+    "s": "safe",
+    "r": "Natural spice, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "starch": {
+    "s": "safe",
+    "r": "Common thickener, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "stevia": {
+    "s": "safe",
+    "r": "Natural zero-calorie sweetener, generally safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "sucralose": {
+    "s": "caution",
+    "r": "Artificial sweetener; may disrupt gut bacteria.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "sugar": {
+    "s": "caution",
+    "r": "Empty calories; excess linked to obesity, diabetes.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "suji": {
+    "s": "safe",
+    "r": "Semolina — generally safe.",
+    "allergens": [
+      "gluten"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "sulphur dioxide": {
+    "s": "harmful",
+    "r": "Can trigger asthma; restricted for many food uses.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "sunflower lecithin": {
+    "s": "safe",
+    "r": "Natural emulsifier, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "sunflower oil": {
+    "s": "safe",
+    "r": "Unsaturated fat, acceptable in moderation.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "sunflower seeds": {
+    "s": "safe",
+    "r": "Rich in Vitamin E, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "sunset yellow": {
+    "s": "harmful",
+    "r": "INS 110 — linked to hyperactivity, possible carcinogen.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "sweet potato": {
+    "s": "safe",
+    "r": "Nutrient-dense, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "talc": {
+    "s": "caution",
+    "r": "Talcum — may contain asbestos fibres; concerns with purity.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "tamarind": {
+    "s": "safe",
+    "r": "Natural souring agent, rich in tartaric acid.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "tandoori masala": {
+    "s": "safe",
+    "r": "Spice blend, generally safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "tapioca": {
+    "s": "safe",
+    "r": "Root starch, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "tapioca starch": {
+    "s": "safe",
+    "r": "Gluten-free starch, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "tartaric acid": {
+    "s": "safe",
+    "r": "Natural acid from grapes, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "tartrazine": {
+    "s": "harmful",
+    "r": "INS 102 — hyperactivity in children, allergies.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "tbhq": {
+    "s": "caution",
+    "r": "Tertiary butylhydroquinone — synthetic antioxidant.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "textured vegetable protein": {
+    "s": "caution",
+    "r": "Heavily processed soy derivative.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "thiamine": {
+    "s": "safe",
+    "r": "Vitamin B1 — essential.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "til": {
+    "s": "safe",
+    "r": "Sesame — nutritious and safe.",
+    "allergens": [
+      "sesame"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "titanium dioxide": {
+    "s": "caution",
+    "r": "Possible carcinogen; banned in EU food in 2022.",
+    "allergens": [],
+    "confidence": "disputed",
+    "source": "FSSAI Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — permitted additive; some additives in this class have been reviewed by WHO/EFSA for health effects."
+  },
+  "tomato": {
+    "s": "safe",
+    "r": "Natural vegetable, lycopene-rich.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "tomato powder": {
+    "s": "safe",
+    "r": "Dehydrated tomato, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "toor dal": {
+    "s": "safe",
+    "r": "Pigeon pea — good protein source.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "trehalose": {
+    "s": "caution",
+    "r": "Sugar substitute — may promote certain gut bacteria.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "turmeric": {
+    "s": "safe",
+    "r": "Powerful anti-inflammatory curcumin content.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "tvp": {
+    "s": "caution",
+    "r": "Textured vegetable protein — processed soy.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "urad dal": {
+    "s": "safe",
+    "r": "Black gram — protein-rich.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "vanaspati": {
+    "s": "harmful",
+    "r": "Partially hydrogenated fat — high trans fat.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "Flagged by FSSAI/WHO/IARC guidance on food safety risk — see linked regulatory notes for this ingredient class."
+  },
+  "vanilla": {
+    "s": "safe",
+    "r": "Natural flavour, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "vanillin": {
+    "s": "caution",
+    "r": "Synthetic vanilla — safe in small amounts but artificial.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "vinegar": {
+    "s": "safe",
+    "r": "Natural acid, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "vitamin a": {
+    "s": "safe",
+    "r": "Essential vitamin, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "vitamin b1": {
+    "s": "safe",
+    "r": "Thiamine — essential B vitamin.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "vitamin b12": {
+    "s": "safe",
+    "r": "Cobalamin — essential B vitamin.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "vitamin b2": {
+    "s": "safe",
+    "r": "Riboflavin — essential B vitamin.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "vitamin b6": {
+    "s": "safe",
+    "r": "Pyridoxine — essential B vitamin.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "vitamin c": {
+    "s": "safe",
+    "r": "Ascorbic acid — antioxidant vitamin.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "vitamin d": {
+    "s": "safe",
+    "r": "Essential for bone health.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "vitamin e": {
+    "s": "safe",
+    "r": "Tocopherol — antioxidant, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "vitamin k": {
+    "s": "safe",
+    "r": "Essential for clotting, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "walnuts": {
+    "s": "safe",
+    "r": "Rich in omega-3, heart-healthy.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "water": {
+    "s": "safe",
+    "r": "No concern.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "wax": {
+    "s": "caution",
+    "r": "Coating agent — type varies; carnauba wax is safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "wheat flour": {
+    "s": "safe",
+    "r": "Common grain flour, fine in moderation.",
+    "allergens": [
+      "gluten"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "whey": {
+    "s": "safe",
+    "r": "Milk protein, safe.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "whey powder": {
+    "s": "safe",
+    "r": "Milk protein, safe.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "whey protein": {
+    "s": "safe",
+    "r": "High-quality protein, safe.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "white pepper": {
+    "s": "safe",
+    "r": "Natural spice, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "whole milk powder": {
+    "s": "caution",
+    "r": "High saturated fat but natural.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "whole wheat flour": {
+    "s": "safe",
+    "r": "Whole grain, retains fibre and nutrients.",
+    "allergens": [
+      "gluten"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "xanthan gum": {
+    "s": "safe",
+    "r": "Natural thickener from fermentation, safe.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "xylitol": {
+    "s": "caution",
+    "r": "Sugar alcohol — toxic to dogs; excess causes GI issues in humans.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "yeast": {
+    "s": "safe",
+    "r": "Natural leavening agent.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "yeast extract": {
+    "s": "caution",
+    "r": "Contains natural glutamates — hidden MSG-like effect.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General nutrition guidance (FSSAI dietary guidelines / WHO recommendations on processed food components)."
+  },
+  "yogurt": {
+    "s": "safe",
+    "r": "Probiotic-rich, good calcium.",
+    "allergens": [
+      "dairy"
+    ],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  },
+  "zinc": {
+    "s": "safe",
+    "r": "Essential mineral, immune function.",
+    "allergens": [],
+    "confidence": "established",
+    "source": "General food composition reference — no specific regulatory or health-body flag for this ingredient."
+  }
+}

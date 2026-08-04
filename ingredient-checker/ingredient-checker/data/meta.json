@@ -1,0 +1,8 @@
+{
+  "datasetVersion": "1.1.0",
+  "lastUpdated": "2026-07-29",
+  "ingredientCount": 474,
+  "snackCount": 25,
+  "notes": "v1.1.0 adds allergen tagging, source references, and disputed/established confidence tags on top of the original v1.0.0 ingredient list.",
+  "disclaimer": "This tool provides general informational guidance only and is not medical, dietary, or professional advice. Ingredient risk levels reflect general food-safety guidance (e.g. FSSAI, WHO/IARC, EFSA) and may be disputed or evolving. Always consult a qualified healthcare professional for dietary decisions, especially if you have allergies, medical conditions, or are pregnant/nursing."
+}
