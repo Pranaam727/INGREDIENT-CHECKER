@@ -20,8 +20,7 @@ pipeline {
                     find . -maxdepth 3 -not -path '*/.*' | wc -l
 
                     echo "--- Checking Key Web Files ---"
-                    find . -maxdepth 2 -type f \( -name "*.html" -o -name "*.css" -o -name "*.js" -o -name "*.json" \)
-                '''
+find . -maxdepth 2 -type f -name "*.html" -o -name "*.css" -o -name "*.js" -o -name "*.json"    '''
             }
         }
 
