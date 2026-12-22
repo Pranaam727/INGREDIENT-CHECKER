@@ -14,24 +14,26 @@ pipeline {
 
         stage('Sanity Checks') {
             steps {
-                echo "Running basic file integrity checks..."
+                echo "Running checks on the actual app folder..."
                 sh '''
-                    echo "--- File Count ---"
-                    find . -maxdepth 3 -not -path '*/.*' | wc -l
-
-                    echo "--- Checking Key Web Files ---"
-find . -maxdepth 2 -type f -name "*.html" -o -name "*.css" -o -name "*.js" -o -name "*.json"    '''
+                    APP_DIR="./files/ingredient-checker/ingredient-checker"
+                    echo "--- App Files ---"
+                    find "$APP_DIR" -maxdepth 2 -type f -name "*.html" -o -name "*.css" -o -name "*.js" -o -name "*.json"
+                '''
             }
         }
-
         stage('Test & Validate') {
             steps {
-                echo "Validating HTML files..."
+                echo "Validating HTML and JSON files..."
                 sh '''
-                    for file in $(find . -maxdepth 2 -name "*.html"); do
-                        echo "Found HTML: $file ($(wc -l < "$file") lines)"
+                    APP_DIR="./files/ingredient-checker/ingredient-checker"
+                    test -f "$APP_DIR/index.html"
+                    test -f "$APP_DIR/manifest.json"
+                    echo "Found index.html ($(wc -l < "$APP_DIR/index.html") lines)"
+                    echo "Checking JSON syntax with python3..."
+                    for f in $(find "$APP_DIR" -name "*.json"); do
+                        python3 -m json.tool "$f" > /dev/null && echo "Valid JSON: $f"
                     done
-                    echo "All sanity checks passed!"
                 '''
             }
         }
