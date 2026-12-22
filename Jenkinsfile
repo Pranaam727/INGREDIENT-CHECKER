@@ -40,11 +40,12 @@ find . -maxdepth 2 -type f -name "*.html" -o -name "*.css" -o -name "*.js" -o -n
                 echo "Deploying INGREDIENT-CHECKER to Nginx..."
                 sh '''
                     rm -rf /var/www/html/*
-                    cp -r ./* /var/www/html/
+                    cp -r ./files/ingredient-checker/ingredient-checker/* /var/www/html/
                     echo "Deployment completed Pranaam...!!!"
                 '''
             }
         }
+
     }
 
     post {
