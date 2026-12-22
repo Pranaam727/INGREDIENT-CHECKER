@@ -1,5 +1,5 @@
 # Ingredient Checker — Indian Snacks
-
+-> Pranaam
 Offline-first tool that analyses ingredient labels of Indian snacks and flags them as
 **safe**, **caution**, or **harmful**, using photo/OCR input, manual text entry, or a
 built-in snack database. This is the restructured **v1.1.0** — a proper multi-file
