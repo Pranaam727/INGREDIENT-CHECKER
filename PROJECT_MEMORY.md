@@ -126,9 +126,9 @@
 - **Passed:** Live API health endpoint HTTP 200 and Swagger HTTP 200.
 - **Passed:** Legacy 13-file SHA-256 preservation comparison.
 - **Not passed/failed:** Bare recursive `pnpm typecheck`, `pnpm test`, and `pnpm build` wrappers failed in this shell because `pnpm` was not globally resolved, not due to source/test failures.
-- **Pending:** Docker/PostgreSQL startup and Compose validation.
-- **Pending:** Playwright Chromium installation/browser E2E.
-- **Pending:** Middleware wildcard deprecation warning reproduction may require live Nest startup logging; source review found possible future warning risk.
+- **Verified PASS:** Playwright Chromium installation and browser E2E.
+- **Verified NOT EXECUTED:** Docker/PostgreSQL startup, Compose validation, container health, and database connectivity because Docker Desktop/CLI is unavailable.
+- **Verified PASS:** Live Nest startup produced no middleware wildcard deprecation warning.
 
 ## 19. Completed Milestones
 - M0 workspace implementation was previously produced and is present locally.
@@ -154,3 +154,15 @@
 - 2026-12-23: Live API health endpoint and Swagger route returned HTTP 200.
 - 2026-12-23: Docker CLI/Desktop and browser E2E remained unavailable; WSL lacked a Node executable.
 - 2026-12-23: Created `AGENTS.md` and `PROJECT_MEMORY.md` with public-safe content only.
+- 2026-12-23: Reviewed and secret-scanned both files; staged exactly `AGENTS.md` and `PROJECT_MEMORY.md` only.
+- 2026-12-23: Created documentation-only commit `f28bec6` (`docs: add project memory and agent instructions`).
+- 2026-12-23: Pushed `feature/m0-foundation` to `origin/feature/m0-foundation` and set it as the tracking branch.
+- 2026-12-23 M0 final verification: Native Windows environment is Node v24.19.0, win32, Corepack 0.35.0, pnpm 12.30.1, Git 2.53.0.windows.2.
+- 2026-12-23 M0 final verification: Docker CLI/Desktop and psql are not available in Windows PATH or as running processes; Docker/PostgreSQL validation, startup, health, and connectivity are NOT EXECUTED. Manual Docker Desktop installation is required; no Docker/WSL workaround was attempted.
+- 2026-12-23 M0 final verification: Playwright Chromium was installed from existing workspace dependencies. Actual Chromium E2E passed 1/1 test.
+- 2026-12-23 M0 final verification: Package-level strict typechecks passed for domain, contracts, API, and web; package-level builds passed for domain, contracts, API, and Next.js web.
+- 2026-12-23 M0 final verification: ESLint passed, Prettier format check passed, Jest/Supertest passed 1 suite and 2 tests.
+- 2026-12-23 M0 final verification: Live Next.js web shell returned HTTP 200; live API health returned 200 `{ "status": "ok" }`; Swagger route returned HTTP 200.
+- 2026-12-23 M0 final verification: All 13 legacy-versus-original SHA-256 file comparisons matched exactly.
+- 2026-12-23 M0 final verification: Bare `pnpm typecheck` and bare `pnpm build` wrappers failed only because pnpm is not exposed as a native Windows command; equivalent package-level Corepack invocations passed. `pnpm lint`, format check, and API test wrappers passed or were invoked successfully.
+- 2026-12-23 M0 final verification: Nest live startup and route resolution showed no middleware wildcard deprecation warning. The wildcard line remains in source as an observed non-failing implementation detail.
