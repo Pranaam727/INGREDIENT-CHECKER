@@ -1,0 +1,14 @@
+{
+  "name": "@ingredient-checker/config",
+  "version": "0.1.0",
+  "private": true,
+  "files": [
+    "tsconfig.base.json",
+    "tsconfig.node.json",
+    "prettier.json",
+    "jest.base.cjs"
+  ],
+  "scripts": {
+    "typecheck": "node -e \"console.log('config ok')\""
+  }
+}

@@ -175,3 +175,9 @@
 - 2026-12-23 M0 PostgreSQL verification: Restarting only `ingredient-checker-postgres` left the container at `Up ... (healthy)`, and the unique record was returned after restart with created timestamp `2026-12-23 18:03:38.556048+00`, confirming named-volume persistence.
 - 2026-12-23 M0 PostgreSQL verification: `DROP SCHEMA m0_verification CASCADE` removed only the test schema and table. A final query returned schema count 0. No application schema or table was modified or deleted.
 - 2026-12-23 M0 infrastructure rerun: Docker Compose validation, lint, all package typechecks, Jest/Supertest, and format check passed.
+- 2026-12-23 M0 source-baseline review: HEAD and origin/feature/m0-foundation both remain 5415a6c; branch is synchronized and no staged files exist.
+- 2026-12-23 M0 source-baseline review: M0 implementation remains untracked and must not be published without explicit authorization. No files were staged, committed, reset, cleaned, or deleted.
+- 2026-12-23 M0 source-baseline review: `node_modules`, `.next`, `dist`, `tsconfig.tsbuildinfo`, `test-results`, `.env`, and `.agents/` are local-only and excluded or local-sensitive. `.env.example` is the only environment template intended for version control.
+- 2026-12-23 M0 source-baseline review: Frozen offline pnpm install, lint, strict package typechecks, builds, Jest/Supertest, and format check passed. Playwright browser E2E passed earlier and is included in M0 completion evidence.
+- 2026-12-23 M0 source-baseline review: All 13 legacy `v1` files match original repository copies by SHA-256. Legacy datasets remain quarantined and are not approved scientific production data.
+- 2026-12-23 M0 source-baseline review: Secret-pattern scan found only placeholder password text and public localhost/remote URLs; no real API key, bearer token, private key, credential URI, or secret value was identified.
