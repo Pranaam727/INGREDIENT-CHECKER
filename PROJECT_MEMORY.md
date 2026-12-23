@@ -181,3 +181,4 @@
 - 2026-12-23 M0 source-baseline review: Frozen offline pnpm install, lint, strict package typechecks, builds, Jest/Supertest, and format check passed. Playwright browser E2E passed earlier and is included in M0 completion evidence.
 - 2026-12-23 M0 source-baseline review: All 13 legacy `v1` files match original repository copies by SHA-256. Legacy datasets remain quarantined and are not approved scientific production data.
 - 2026-12-23 M0 source-baseline review: Secret-pattern scan found only placeholder password text and public localhost/remote URLs; no real API key, bearer token, private key, credential URI, or secret value was identified.
+- 2026-12-23 M0 publication: Commit `91f6462` (`chore: publish verified M0 monorepo foundation`) published 62 approved files to `feature/m0-foundation` after passing frozen install, lint, typecheck, tests, format, builds, Playwright, Compose, Docker health, PostgreSQL, and secret checks.
