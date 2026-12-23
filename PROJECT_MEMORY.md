@@ -1,0 +1,156 @@
+# PROJECT_MEMORY.md — Ingredient Checker 2.0
+
+## Status Legend
+- **Verified fact:** Confirmed directly from local Git, files, commands, or test execution.
+- **Previously reported:** Reported in prior project handoff context but independently re-verified where possible.
+- **Approved decision:** Explicit approved architecture or scope.
+- **Assumption:** Plausible but not independently proven.
+- **Unresolved:** Requires further work or expert review.
+
+## 1. Product Vision and Target Users
+- **Verified fact:** Ingredient Checker 2.0 is intended to move beyond the legacy Indian-snack prototype toward a reviewed, architecture-governed application.
+- **Approved decision:** Product assessment, personal tracking, and production scientific data are deferred by milestone; M0 is an engineering foundation shell.
+- Target users include consumers checking packaged food ingredients, with later personal tracking and reporting capabilities. Production safety language requires scientific and regulatory review.
+
+## 2. Existing Application Background
+- **Verified fact:** The tracked repository contains the legacy static application in `index.html`, `README.md`, and `files/`.
+- **Previously reported:** The legacy app is v1.1.0, uses a vanilla JS/HTML/CSS stack, Tesseract.js OCR, local JSON data, and browser local storage.
+- **Verified fact:** A byte-for-byte copy of `files/ingredient-checker/ingredient-checker/` exists under `legacy/v1/`; SHA-256 hashes for all 13 copied files match the originals.
+- **Unresolved:** Legacy claims, ingredient classifications, and source fields require scientific expert review before promotion.
+
+## 3. Task 01 Audit Findings
+- **Previously reported and present in docs:** Allergen omissions include peanuts, tree nuts, wheat starch, barley flour, sulphites, lactose, and `rai`.
+- **Previously reported and present in docs:** Legacy data has a false-positive cocoa-butter dairy tag, duplicate/conflicting INS aliases, and generic source fields.
+- These findings do not verify scientific conclusions and must be treated as migration-risk findings, not authoritative results.
+
+## 4. Task 02 Architectural Decisions
+- **Approved decision:** pnpm monorepo; Next.js/React/TypeScript frontend; NestJS/TypeScript REST/OpenAPI backend; PostgreSQL/Prisma; Supabase Auth; modular monolith; pure TypeScript domain package; strict module boundaries.
+- **Approved decision:** Docker Compose for local PostgreSQL and GitHub Actions for CI.
+- **Approved decision:** Jest and Supertest for API/unit tests; Playwright for browser E2E.
+
+## 5. Task 03 Final Architecture Decisions
+- **Approved decision:** URI API versioning at `/api/v1`; strict validation; centralized error envelopes; Helmet; CORS allowlisting; structured request logging.
+- **Approved decision:** M0 defers Supabase Auth, HttpOnly session handling, Prisma schema, database RLS, scientific engine, OCR/barcode production workflows, and personal health features.
+- **Unresolved expert-review:** FSSAI category-scoped authorizations, sulphite wording, INS 322 source dependence, free-from substantiation, ODbL/ICMR-NIN licensing, clinical emergency triggers, and DPDP Act review.
+
+## 6. Task 04 M0 Implementation Report
+- **Verified fact:** M0 implementation exists entirely as untracked local files while HEAD remains the legacy baseline.
+- M0 includes a Next.js shell, NestJS API shell, shared domain/contracts packages, shared TypeScript config, Docker Compose, API health endpoint, Swagger, Jest/Supertest, Playwright configuration, CI workflow, documentation, and legacy copy.
+- **Previously reported achievement:** API health and Swagger were implemented in M0.
+- **Verified result:** Live local health and Swagger checks returned successfully.
+
+## 7. Actual Local Git and HEAD
+- **Verified fact:** Actual root: `C:\Projects\Ingredient-Checker`.
+- **Verified fact:** Branch: `feature/m0-foundation`.
+- **Verified fact:** HEAD: `4cb930f0b864c7a4f5948ab5f543e96e8edc6f34`.
+- **Verified fact:** Remote: `origin https://github.com/Pranaam727/INGREDIENT-CHECKER.git`.
+- **Verified fact:** `git status --short --branch` is clean with respect to tracked files and shows M0 files as untracked.
+- No tracked modifications or staged changes were present during takeover.
+- No changes made after the historical baseline are identified beyond the untracked M0 implementation itself.
+
+## 8. Complete Project Structure
+- Top-level legacy: `README.md`, `Jenkinsfile`, `index.html`, `files/`, archives.
+- M0: `apps/web`, `apps/api`, `packages/domain`, `packages/contracts`, `packages/config`, `docs/architecture`, `docs/security`, `docs/data-governance`, `docs/api`, `legacy/v1`, `.github/workflows`, Docker Compose, pnpm workspace and lockfile.
+- M0 build outputs and test caches are currently present locally where ignored or untracked, including API/dist, package/dist, Next `.next`, tsbuildinfo, and test-results.
+- `.agents/` exists locally and must not be overwritten or published; it is untracked.
+
+## 9. Technology Stack and Pinned Versions
+- Node: 24.19.0 verified locally. Package `package.json` requires Node >=22 and pnpm >=10.
+- pnpm: packageManager `pnpm@12.30.1`; Corepack reports 12.30.1 and dependencies installed successfully through direct Corepack invocation.
+- Git: 2.53.0.windows.2 verified.
+- Next.js 16.5.3, React 19.3.1, TypeScript 5.9.3.
+- NestJS 11.2.14, Swagger 11.4.8, Helmet 9.0.0, Zod 4.6.7.
+- PostgreSQL Docker image: `postgres:16-alpine` configured.
+- Jest 30.5.2, Supertest 7.3.2, Playwright 1.66.1, ESLint 9.39.5, Prettier 3.10.3.
+- Docker CLI/Desktop and psql were unavailable in Windows PATH during takeover.
+
+## 10. Existing Changes and Untracked Files
+- **Verified fact:** All M0 source/configuration directories and files are untracked.
+- Existing untracked top-level items include `.agents/`, `.github/`, `apps/`, `docs/`, `legacy/`, `packages/`, configuration, package manifests, lockfile, and `.env.example`.
+- No `AGENTS.md` or `PROJECT_MEMORY.md` existed before takeover; these files are now newly created.
+- No tracked modifications or staged changes existed before takeover.
+
+## 11. Legacy Application Preservation
+- **Verified fact:** Legacy files under `legacy/v1/` match original files under `files/ingredient-checker/ingredient-checker/` by SHA-256.
+- Legacy JSON datasets are quarantined and are not approved production data.
+- Original tracked repository files remain unchanged.
+
+## 12. Security Requirements
+- Public health endpoint must expose only liveness status.
+- Helmet, strict CORS, strict validation, centralized errors, and request IDs are M0 requirements.
+- Personal data later requires Supabase/JWT verification, Next.js HttpOnly session handling, PostgreSQL FORCE RLS, cross-user isolation tests, authorization tests, and rate/CSRF controls.
+- `.env` is ignored. `.env.example` contains placeholders only.
+- Public memory must never contain credentials or private user data.
+
+## 13. Scientific and Regulatory Requirements
+- Scientific engine and production data require source evidence, provenance, normalization, validation, review, approval, and production stages.
+- Never present a disputed or insufficient-evidence ingredient as guaranteed safe or harmful.
+- Later science and emergency logic require independent expert review; software tests do not establish scientific correctness.
+- Legacy data is not authoritative production evidence.
+
+## 14. Database Architecture
+- **Approved decision:** PostgreSQL 16; Prisma ORM; Docker local development; local-only binding to `127.0.0.1`; later FORCE RLS with a non-bypass role and transaction-local session claims.
+- **Not implemented:** Prisma schema, migrations, database models, RLS policies, and auth database integration.
+
+## 15. API Architecture
+- NestJS modular REST API; base `/api`; URI versioning `/api/v1`.
+- M0 route: `GET /api/v1/health`.
+- Swagger at `/api/docs` when enabled.
+- Standardized error envelope and strict request validation.
+- M1 onward requires authenticated domain routes and authorization boundaries.
+
+## 16. Outstanding Expert-Review Requirements
+- FSSAI category-scoped ingredient authorizations.
+- Sulphite labeling and threshold wording.
+- Source-dependent lecithin (INS 322) evidence.
+- Verified-free-from substantiation.
+- Open Food Facts ODbL and ICMR-NIN attribution/licensing.
+- Clinical emergency trigger review.
+- Indian DPDP Act legal/data-governance review.
+
+## 17. Environment and Tooling Problems
+- **Verified fact:** Windows PATH lacked `pnpm`, `docker`, and `psql` commands.
+- Corepack direct invocation worked, while `corepack enable` was blocked from creating a shim in `C:\Program Files\nodejs`.
+- Recursive package scripts that invoke bare `pnpm` could not run in the local Windows shell because the pnpm shim is not globally available.
+- Equivalent package tasks were executed successfully through `corepack pnpm --filter ...`.
+- Docker/Desktop could not be queried because Docker CLI was unavailable.
+- WSL Ubuntu 2 was stopped; WSL shell reported no Node executable. No global configuration or cross-platform executable mixing was performed.
+- Docker/PostgreSQL and Playwright browser E2E remain unexecuted pending usable tooling.
+
+## 18. Tests Completed, Failed and Pending
+- **Passed:** ESLint across workspace.
+- **Passed:** Strict typecheck for domain, contracts, API, and web packages.
+- **Passed:** API Jest/Supertest suite: 1 suite, 2 tests.
+- **Passed:** Prettier format check.
+- **Passed:** Package builds for domain, contracts, API, and Next.js web.
+- **Passed:** Live API health endpoint HTTP 200 and Swagger HTTP 200.
+- **Passed:** Legacy 13-file SHA-256 preservation comparison.
+- **Not passed/failed:** Bare recursive `pnpm typecheck`, `pnpm test`, and `pnpm build` wrappers failed in this shell because `pnpm` was not globally resolved, not due to source/test failures.
+- **Pending:** Docker/PostgreSQL startup and Compose validation.
+- **Pending:** Playwright Chromium installation/browser E2E.
+- **Pending:** Middleware wildcard deprecation warning reproduction may require live Nest startup logging; source review found possible future warning risk.
+
+## 19. Completed Milestones
+- M0 workspace implementation was previously produced and is present locally.
+- M0 reconciliation package checks and live API smoke checks are partially complete.
+
+## 20. Current Development Milestone
+- **M0 reconciliation only.** M1 has not started.
+
+## 21. Next Authorized Tasks
+- Complete M0 reconciliation without beginning M1.
+- Decide whether to fix the Nest middleware wildcard pattern only if a verified non-breaking warning or runtime issue exists.
+- Repair local pnpm invocation/documentation if the user chooses to authorize global Corepack setup or an alternative environment.
+- Run Docker/PostgreSQL and Playwright only if Docker Desktop and browser tooling become usable.
+- Create the user-authorized publication commit only for `AGENTS.md` and `PROJECT_MEMORY.md`, after exact diff and secret review.
+
+## 22. Chronological Progress Changelog
+- 2026-12-23: Verified actual repository root and remote; actual branch `feature/m0-foundation`; HEAD `4cb930f`.
+- 2026-12-23: Verified M0 implementation existed only as untracked files and preserved it without deletion or reset.
+- 2026-12-23: Verified all 13 legacy preservation copies match originals by SHA-256.
+- 2026-12-23: Verified Node, Git, pnpm package metadata, WSL/Docker/psql availability, and public docs.
+- 2026-12-23: Installed/frozen dependencies via direct Corepack pnpm; corepack lockfile supply-chain check passed.
+- 2026-12-23: ESLint passed; package typechecks passed; 2 API tests passed; format check passed; all M0 builds passed.
+- 2026-12-23: Live API health endpoint and Swagger route returned HTTP 200.
+- 2026-12-23: Docker CLI/Desktop and browser E2E remained unavailable; WSL lacked a Node executable.
+- 2026-12-23: Created `AGENTS.md` and `PROJECT_MEMORY.md` with public-safe content only.
