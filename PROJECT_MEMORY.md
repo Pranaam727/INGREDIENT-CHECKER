@@ -166,3 +166,12 @@
 - 2026-12-23 M0 final verification: All 13 legacy-versus-original SHA-256 file comparisons matched exactly.
 - 2026-12-23 M0 final verification: Bare `pnpm typecheck` and bare `pnpm build` wrappers failed only because pnpm is not exposed as a native Windows command; equivalent package-level Corepack invocations passed. `pnpm lint`, format check, and API test wrappers passed or were invoked successfully.
 - 2026-12-23 M0 final verification: Nest live startup and route resolution showed no middleware wildcard deprecation warning. The wildcard line remains in source as an observed non-failing implementation detail.
+- 2026-12-23 M0 PostgreSQL verification: Docker Desktop 29.10.2 and Docker Compose v5.8.1 were available through `C:\Users\Admin\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe`.
+- 2026-12-23 M0 PostgreSQL verification: `docker compose --env-file .env.example config --quiet` passed. Container `ingredient-checker-postgres` was running PostgreSQL 16 Alpine and was reported `healthy` by Docker health state.
+- 2026-12-23 M0 PostgreSQL verification: Named volume `ingredient_checker_pgdata` is mounted read/write at `/var/lib/postgresql/data`; Docker reported source `/var/lib/docker/volumes/ingredient_checker_pgdata/_data`, destination `/var/lib/postgresql/data`, driver `local`.
+- 2026-12-23 M0 PostgreSQL verification: `pg_isready -h 127.0.0.1 -p 5432 -U ic_dev_user -d ingredient_checker_dev` returned `127.0.0.1:5432 - accepting connections`.
+- 2026-12-23 M0 PostgreSQL verification: SQL connection returned database `ingredient_checker_dev`, user `ic_dev_user`, and `PostgreSQL 16.16 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit`.
+- 2026-12-23 M0 PostgreSQL verification: Before the probe, schema `m0_verification` count was 0. A committed probe created only that schema, table `m0_verification.persistence_probe`, and record `m0-persistence-2026-12-23-a1239e2`.
+- 2026-12-23 M0 PostgreSQL verification: Restarting only `ingredient-checker-postgres` left the container at `Up ... (healthy)`, and the unique record was returned after restart with created timestamp `2026-12-23 18:03:38.556048+00`, confirming named-volume persistence.
+- 2026-12-23 M0 PostgreSQL verification: `DROP SCHEMA m0_verification CASCADE` removed only the test schema and table. A final query returned schema count 0. No application schema or table was modified or deleted.
+- 2026-12-23 M0 infrastructure rerun: Docker Compose validation, lint, all package typechecks, Jest/Supertest, and format check passed.
